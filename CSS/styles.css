@@ -1,0 +1,204 @@
+/* loader css */
+#preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #121212;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.cube {
+  width: 60px;
+  height: 60px;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: spinCube 1.5s infinite cubic-bezier(0.67, -0.41, 0.38, 1.4);
+}
+
+.side {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #61dafb 0%, #0a192f 100%);
+  opacity: 0.9;
+  border-radius: 10px;
+  box-shadow: 0 0 40px #61dafb33;
+}
+
+.front {
+  transform: rotateY(0deg) translateZ(30px);
+}
+.back {
+  transform: rotateY(180deg) translateZ(30px);
+}
+.right {
+  transform: rotateY(90deg) translateZ(30px);
+}
+.left {
+  transform: rotateY(-90deg) translateZ(30px);
+}
+.top {
+  transform: rotateX(90deg) translateZ(30px);
+}
+.bottom {
+  transform: rotateX(-90deg) translateZ(30px);
+}
+@keyframes spinCube {
+  0% {
+    transform: rotateX(0deg) rotateY(0deg);
+  }
+  100% {
+    transform: rotateX(360deg) rotateY(360deg);
+  }
+}
+/* header */
+/* 1. Navbar Styling */
+.navbar {
+  background-color: #1c1c1c !important; /* Sky Blue */
+  padding: 1rem 0;
+  box-shadow: 0 2px 5px #ffffff;
+}
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+.navbar-brand img {
+  height: 40px;
+  margin-right: 10px;
+}
+
+/* 2. Toggle Button Styling (White Box) */
+.navbar-toggler-btn {
+  border: none;
+  background-color: #fff; /* White Box */
+  padding: 8px 10px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba(0, 123, 255, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e"); /* Sky Blue lines for better contrast */
+}
+.navbar-toggler-btn:hover {
+  box-shadow: 0 0 10px #fff;
+}
+
+/* 3. Offcanvas Menu Styling (Opens from Right) */
+.offcanvas.offcanvas-end {
+  width: 280px;
+  background: linear-gradient(-45deg, #0d0d0d, #157b97, #48c3e5);
+  box-shadow: -5px 0 15px #48c3e5;
+}
+
+.offcanvas-body .nav-link {
+  color: #1c1c1c;
+  padding: 12px 15px;
+  font-size: 1.5rem;
+  font-weight: 400;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.offcanvas-body .nav-link:hover {
+  color: #fff;
+  background: linear-gradient(125deg, #0d0d0d, #157b97, #48c3e5);
+  border: none;
+}
+
+/* 4. Hero Section Styling */
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh; /* To keep it below the fixed navbar */
+  padding-top: 56px; /* Space for fixed navbar */
+  text-align: center;
+  background: linear-gradient(
+    -35deg,
+    #48c3e5,
+    #1c1c1c,
+    #0d0d0d,
+    #48c3e5
+  ); /* Light blue gradient */
+  color: #48c3e5;
+  padding: 20px;
+}
+span {
+  color: #48c3e5;
+  font-weight: 900;
+  background: linear-gradient(to left, #fff, #48c3e5, #48c3e5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-section h1 {
+  font-size: clamp(2.3rem, 5vw, 4rem); /* Responsive font size */
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #fff; /* Darker blue for main heading */
+}
+.animated-text-container {
+  min-height: 70px; /* Prevents layout shift */
+}
+.animated-text {
+  font-size: clamp(1.5rem, 6vw, 2.5rem);
+  font-weight: 600;
+  linear-color: #fff; /* Blue for animated text */
+  margin-bottom: 25px;
+  font-weight: 800;
+}
+.hero-section p {
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+/* increase sale */
+.stat-box {
+  background: #111;
+  box-shadow: 0 0 25px rgba(72, 195, 229, 0.2);
+  transition: 0.3s;
+  height: 160px; /* Fixed box height for uniformity */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px 50px;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 45px rgba(72, 195, 229, 0.45);
+}
+
+.count {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #48c3e5;
+  margin-bottom: 8px;
+}
+
+.stat-box p {
+  color: #fff;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+/* Responsive text for mobile */
+@media (max-width: 576px) {
+  .count {
+    font-size: 2rem;
+  }
+  .stat-box {
+    height: 140px;
+  }
+}
+
+/* ===================footer============================= */

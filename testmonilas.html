@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>LS Fire Services</title>
+  
+  <!-- Favicon (Title ke sath chhoti image/tab icon) -->
+  <link rel="icon" type="image/png" href="images/logo1.png">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="CSS/style.css">
+
+  <!-- JavaScript (galat attribute 'script' ki jagah 'src' use karo) -->
+  <script src="script/script.js"></script>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ========== TESTIMONIALS SECTION ========== -->
+<section class="testimonial-section py-5" style=" background: linear-gradient(135deg, #0d0d0d, #1a1a1a);">
+  <div class="container text-center text-white">
+    <h2 class="fw-bold mb-5 text-info">What Our Clients Say</h2>
+
+    <!-- Testimonial Display Box -->
+    <div id="testimonial-display" class="testimonial-box mx-auto p-4">
+      <p class="fst-italic fade-text">“Their fire safety solutions are excellent! Installation was fast and professional.”</p>
+      <h5 class="text-info mt-3">Muhammad Ali</h5>
+      <small class="text-secondary">CEO, Al-Hafeez Traders</small>
+    </div>
+
+    <!-- Avatar Navigation -->
+    <div class="testimonial-avatars mt-4 d-flex justify-content-center flex-wrap gap-3">
+      <img src="https://i.pravatar.cc/100?img=1" class="client active"
+        data-comment="“Their fire safety solutions are excellent! Installation was fast and professional.”"
+        data-name="Muhammad Ali"
+        data-role="CEO, Al-Hafeez Traders">
+
+      <img src="https://i.pravatar.cc/100?img=2" class="client"
+        data-comment="“Camera installation was smooth and the team provided great support!”"
+        data-name="Ayesha Khan"
+        data-role="Manager, SkyTech Pvt Ltd">
+
+      <img src="https://i.pravatar.cc/100?img=3" class="client"
+        data-comment="“Best extinguisher refill service I’ve used — quick and affordable.”"
+        data-name="Bilal Ahmed"
+        data-role="Owner, SafeZone Services">
+
+      <img src="https://i.pravatar.cc/100?img=4" class="client"
+        data-comment="“They handled fire alarm installation professionally and efficiently.”"
+        data-name="Hasan Raza"
+        data-role="Admin, FireCare Co.">
+
+      
+    </div>
+  </div>
+</section>
+
+    <script>
+      const clients = document.querySelectorAll('.client');
+const display = document.getElementById('testimonial-display');
+
+clients.forEach(client => {
+  client.addEventListener('click', () => {
+    clients.forEach(c => c.classList.remove('active'));
+    client.classList.add('active');
+
+    display.innerHTML = `
+      <p class="fst-italic fade-text">${client.dataset.comment}</p>
+      <h5 class="text-info mt-3">${client.dataset.name}</h5>
+      <small class="text-secondary">${client.dataset.role}</small>
+    `;
+  });
+});
+
+    </script>
+
+</body>
+</html>

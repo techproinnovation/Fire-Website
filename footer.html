@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+     <link rel="stylesheet"  href="CSS/styles.css">
+    <link rel="script" href="script/script.js">   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    </head>
+    <style>
+      .footer-section {
+  background: linear-gradient(180deg, #0c0e11, #10151c);
+  position: relative;
+  overflow: hidden;
+}
+.footer-section::before {
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  top: -25%;
+  left: -25%;
+  background: radial-gradient(
+    circle at top left,
+    rgba(72, 195, 229, 0.15),
+    transparent 60%
+  );
+  animation: glowMove 12s linear infinite alternate;
+}
+@keyframes glowMove {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(50px, 40px);
+  }
+}
+
+.footer-logo-img {
+  width: 140px;
+  height: auto;
+  filter: drop-shadow(0 0 8px rgba(72, 195, 229, 0.5));
+  transition: transform 0.4s ease;
+}
+.footer-logo-img:hover {
+  transform: scale(1.1);
+}
+
+.footer-about {
+  font-size: 0.95rem;
+  color: #bbb;
+  max-width: 280px;
+  transition: 0.4s;
+}
+.footer-about:hover {
+  color: #fff;
+}
+
+.footer-links li {
+  margin: 8px 0;
+}
+.footer-link {
+  color: #bbb;
+  text-decoration: none;
+  position: relative;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+.footer-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: #48c3e5;
+  transition: 0.3s;
+}
+.footer-link:hover {
+  color: #48c3e5;
+}
+.footer-link:hover::after {
+  width: 100%;
+}
+
+.footer-heading::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 40%;
+  height: 2px;
+  background: #48c3e5;
+  border-radius: 10px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  justify-content: flex-start;
+}
+.social-link {
+  color: #48c3e5;
+  font-size: 1.3rem;
+  border: 1px solid rgba(72, 195, 229, 0.3);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s ease;
+  backdrop-filter: blur(10px);
+}
+.social-link:hover {
+  color: #fff;
+  background: #48c3e5;
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(72, 195, 229, 0.6);
+}
+
+.footer-divider {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-section {
+    text-align: center;
+  }
+  .social-icons {
+    justify-content: center;
+  }
+}
+    </style> 
+   <body>
+
+
+<footer class="footer-section py-5" style=" background: linear-gradient(125deg,#1c1c1c #48c3e5 
+            ,#48c3e5,#0d0d0d ,);">
+            
+  <div class="container">
+    <div class="row text-white text-center text-md-start gy-4">
+
+      <!-- Logo -->
+      <div class="col-md-4">
+        <div class="footer-logo d-flex flex-column align-items-center align-items-md-start">
+          <img src="img/logo1.png" alt="Company Logo" class="mb-3 footer-logo-img">
+          <p class="footer-about text-light">Your trusted partner for Fire Alarm, CCTV, and Safety Systems — delivering excellence and protection since day one.</p>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4">
+        <h5 class="text-info fw-bold mb-3 position-relative d-inline-block footer-heading">Quick Links</h5>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#" class="footer-link">Home</a></li>
+          <li><a href="#" class="footer-link">About</a></li>
+          <li><a href="#" class="footer-link">Services</a></li>
+         
+          <li><a href="#" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact & Social -->
+      <div class="col-md-4">
+        <h5 class="text-info fw-bold mb-3 position-relative d-inline-block footer-heading">Get In Touch</h5>
+        <p class="mb-1"><i class="bi bi-telephone-fill text-info"></i>+923197375394</p>
+        <p class="mb-1"><i class="bi bi-envelope-fill text-info"></i> info@firesafety.com</p>
+        <p><i class="bi bi-geo-alt-fill text-info"></i> Nazimabd Peterol Pump</p>
+
+        <div class="social-icons mt-3">
+          <a href="https://www.facebook.com/RaoNomanAhsan" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="footer-divider my-4">
+
+    <div class="text-center text-light small">
+      © <span id="year"></span> Fast Fire Services — All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    
+  </body>
+</html>

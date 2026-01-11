@@ -1,0 +1,219 @@
+:root {
+  --primary: #48c3e5;
+  --white: #ffffff;
+  --dark: #0d0d0d;
+  --gray: #1c1c1c;
+}
+
+body {
+  margin: 0;
+  background-color: var(--dark);
+  font-family: "Poppins", sans-serif;
+  color: var(--white);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* ===== WHY CHOOSE US ===== */
+.why-choose {
+  background-color: var(--gray);
+  padding: 90px 0;
+  text-align: center;
+}
+
+.why-choose h2 {
+  color: var(--primary);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.feature-box {
+  background: #101010;
+  padding: 30px 25px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(72, 195, 229, 0.1);
+  transition: all 0.3s ease;
+}
+
+.feature-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(72, 195, 229, 0.3);
+}
+
+.feature-box i {
+  font-size: 45px;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+/* ===== EXPERTISE ===== */
+
+/* ===== futures / why chhoose us===== */
+.features div {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.features i {
+  font-size: 1.3rem;
+}
+/* service section */
+.services {
+  background: linear-gradient(180deg, #1b1b1b, #121212);
+}
+
+.service-box {
+  background-color: #222;
+  border: 1px solid rgba(72, 195, 229, 0.2);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-box::before {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(72, 195, 229, 0.08);
+  transition: 0.5s;
+}
+
+.service-box:hover::before {
+  top: 0;
+}
+
+.service-box:hover {
+  transform: translateY(-10px);
+  border-color: rgba(72, 195, 229, 0.6);
+  box-shadow: 0 0 25px rgba(72, 195, 229, 0.3);
+}
+/* testmonilas */
+/* ===== TESTIMONIALS ===== */
+.testimonial-box {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 25px rgba(72, 195, 229, 0.15);
+  max-width: 650px;
+  transition: all 0.4s ease;
+  min-height: 180px;
+}
+.testimonial-box:hover {
+  box-shadow: 0 0 35px rgba(72, 195, 229, 0.35);
+}
+.fade-text {
+  opacity: 0;
+  animation: fadeIn 0.6s ease forwards;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.client {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  filter: grayscale(100%);
+  object-fit: cover;
+}
+.client.active {
+  border-color: #48c3e5;
+  filter: grayscale(0%);
+  transform: scale(1.1);
+}
+.client:hover {
+  transform: scale(1.1);
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact-section {
+  background: linear-gradient(180deg, #0c0e11, #10151c);
+}
+.contact-glass {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  max-width: 700px;
+  box-shadow: 0 0 40px rgba(72, 195, 229, 0.25);
+}
+.contact-glass input,
+.contact-glass textarea {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 10px 15px;
+}
+.contact-glass input::placeholder,
+.contact-glass textarea::placeholder {
+  color: #ccc;
+}
+.contact-glass input:focus,
+.contact-glass textarea:focus {
+  border-color: #48c3e5;
+  outline: none;
+  box-shadow: 0 0 10px rgba(72, 195, 229, 0.4);
+}
+.btn-3d {
+  display: inline-block;
+  padding: 14px 36px;
+  background-color: #48c3e5;
+  color: #000;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 6px 0 #1c6d85, 0 8px 18px rgba(0, 0, 0, 0.4);
+  transition: all 0.2s ease-in-out;
+}
+.btn-3d:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 0 #1c6d85, 0 14px 24px rgba(0, 0, 0, 0.5);
+}
+.btn-3d:active {
+  transform: translateY(2px);
+  box-shadow: 0 3px 0 #1c6d85, 0 6px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .client {
+    width: 60px;
+    height: 60px;
+  }
+  .testimonial-box {
+    padding: 1.5rem;
+  }
+}
+
+/* ===== FOOTER STYLE ===== */
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+  .animated-text {
+    font-size: 1.4rem;
+  }
+  .about-content {
+    text-align: center;
+    margin-top: 40px;
+  }
+}

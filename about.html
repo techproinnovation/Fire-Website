@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="img/logo1.png">
+  <link rel="stylesheet" href="CSS/stylfe.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+.about-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+}
+
+.about-img img {
+  width: 100%;
+  height: 430px;  /* PC Image Height */
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(72,195,229,0.25);
+  transition: 0.5s ease;
+}
+
+.about-img img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 40px rgba(72,195,229,0.45);
+}
+
+.about-content h2 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.about-content h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: #d4d4d4;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.btn-3d {
+  background: #48C3E5;
+  color: #000;
+  padding: 12px 26px;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none;
+  box-shadow: 0 4px 0 #2a8ca3;
+  transition: 0.2s;
+}
+
+.btn-3d:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 0 #2a8ca3;
+}
+
+/* MOBILE IMAGE HEIGHT & TEXT CENTER */
+@media(max-width: 991px) {
+  .about-img img {
+    height: 300px;
+  }
+
+  .about-content h2,
+  .about-content h1,
+  .about-content p {
+    text-align: center;
+  }
+}
+
+
+</style>
+</head>
+
+<body>
+<section class="about-section">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- CONTENT FIRST ON MOBILE, SECOND ON PC -->
+      <div class="col-lg-6 order-1 order-lg-2 about-content text-center text-lg-start">
+        <h2 style="color: #48C3E5;">About</h2>
+        <h1 style="color: #fff;">Fire Safety Solutions</h1>
+
+        <p>We provide reliable <strong>Fire Alarm Systems</strong>, 
+           <strong>CCTV Installation</strong>, and complete 
+           <strong>Fire Safety Equipment</strong> maintenance with 
+           top-grade certified experts.</p>
+
+        <p>Our team ensures high-quality protection for homes, offices, 
+           industries, and commercial areas with advanced safety technology.</p>
+
+        <!-- BUTTON FOR PC -->
+        <a href="#contact" class="btn-3d d-none d-lg-inline">Learn More</a>
+      </div>
+
+      <!-- IMAGE SECOND ON MOBILE, FIRST ON PC -->
+      <div class="col-lg-6 order-1 order-lg-1 about-img">
+        <img src="img/abot.png" alt="Fire Safety" class="img-fluid">
+      </div>
+
+      <!-- BUTTON FOR MOBILE ONLY -->
+      <div class="col-12 d-block d-lg-none text-center mt-3 order-3">
+        <a href="#contact" class="btn-3d">Learn More</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
